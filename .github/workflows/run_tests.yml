@@ -2,9 +2,9 @@ name: Run API Tests
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ release ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ release ]
 
 jobs:
   test:
